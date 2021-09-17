@@ -1,0 +1,25 @@
+Welcome!
+
+
+| **When** | **Who** | **Paper** | **Link to paper** |
+|---|---|---|---|
+| September 13th 13:30 CET | Andris | J. Riley et al: Chemically Homogeneous Evolution: A rapid population synthesis approach| https://arxiv.org/pdf/2010.00002.pdf |
+| September 20th 13:30 CET |  -  | - | - |
+| September 27th 13:30 CET |  - | -|  - |
+| October 4th 13:30 CET |  -  | - | - |
+| October 11th 13:30 CET |  - | -|  - |
+| October 18th 13:30 CET |  -  | - | - |
+| October 25th 13:30 CET |  - | -|  - |
+
+
+
+***Some recommended papers below. Please feel free to add interesting papers below:)***
+
+
+*  G.N. Sabhahit et al.L Superadiabaticity and the metallicity independence of the
+Humphreys-Davidson limit (https://arxiv.org/pdf/2107.02183.pdf)
+*  P.Massey et al.: Testing Evolutionary Models with Red Supergiant and Wolf-Rayet
+Populations (https://arxiv.org/pdf/2107.08304.pdf) -> This one is very long but maybe someone has the patience to read it and summarise it:)
+*  M. Ogata et al.: Observability of inflated companion stars after supernovae in massive binaries (https://arxiv.org/pdf/2103.10111.pdf)
+*  S. Toonen et al.: Stellar triples on the edge; Comprehensive overview of the evolution of destabilised triples leading to stellar and binary exotica (https://arxiv.org/pdf/2108.04272.pdf)
+*  A. Hamers et al.: Return of the TEDI: revisiting the Triple Evolution Dynamical Instability channel in triple stars (https://arxiv.org/pdf/2107.13620.pdf)
