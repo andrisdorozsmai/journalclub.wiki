@@ -4,7 +4,7 @@ Welcome!
 | **When** | **Who** | **Paper** | **Link to paper** |
 |---|---|---|---|
 | September 13th 13:30 CET | Andris | J. Riley et al: Chemically Homogeneous Evolution: A rapid population synthesis approach| https://arxiv.org/pdf/2010.00002.pdf |
-| September 20th 13:30 CET |  -  | - | - |
+| September 20th 13:30 CET |  Floris | - | - |
 | September 27th 13:30 CET |  - | -|  - |
 | October 4th 13:30 CET |  -  | - | - |
 | October 11th 13:30 CET |  - | -|  - |
