@@ -7,7 +7,7 @@ Welcome!
 | September 20th 15:30 CET |  Floris | General discussion about pair instability supernova | e.g. https://arxiv.org/pdf/2103.07933.pdf |
 | September 27th 15:30 CET |  - | -|  - |
 | October 4th 15:30 CET |  -  | - | - |
-| October 11th 15:30 CET |  - | -|  - |
+| October 11th 15:30 CET |  Floor | TBD |  TBD |
 | October 18th 15:30 CET |  -  | - | - |
 | October 25th 15:30 CET |  - | -|  - |
 
