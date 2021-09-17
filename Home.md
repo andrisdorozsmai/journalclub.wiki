@@ -13,7 +13,7 @@ Welcome!
 
 
 
-***Some recommended papers below. Please feel free to add interesting papers below:)***
+***Some recommended papers below. Please feel free to add more!***
 
 
 *  G.N. Sabhahit et al.L Superadiabaticity and the metallicity independence of the
