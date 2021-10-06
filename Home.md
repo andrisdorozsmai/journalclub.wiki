@@ -23,3 +23,4 @@ Populations (https://arxiv.org/pdf/2107.08304.pdf) -> This one is very long but 
 *  M. Ogata et al.: Observability of inflated companion stars after supernovae in massive binaries (https://arxiv.org/pdf/2103.10111.pdf)
 *  S. Toonen et al.: Stellar triples on the edge; Comprehensive overview of the evolution of destabilised triples leading to stellar and binary exotica (https://arxiv.org/pdf/2108.04272.pdf)
 *  A. Hamers et al.: Return of the TEDI: revisiting the Triple Evolution Dynamical Instability channel in triple stars (https://arxiv.org/pdf/2107.13620.pdf)
+*  L.A.C van Son et al.: The redshift evolution of the binary black hole merger rate: a weighty matter (https://arxiv.org/pdf/2110.01634.pdf)
