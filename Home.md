@@ -10,7 +10,7 @@ Welcome!
 | October 11th 15:30 CET |  Floor | TBD |  TBD |
 | October 18th 15:30 CET |  -  | - | - |
 | October 25th 15:30 CET |  - | -|  - |
-
+| January 17th 15:30 CET | Eva Laplace [Tentative] | Binary-stripped stars | - |
 
 
 ***Some recommended papers below. Please feel free to add more!***
