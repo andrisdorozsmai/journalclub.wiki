@@ -8,7 +8,7 @@ Welcome!
 | September 27th 15:30 CET |  Tomer | Introduction! |  - |
 | October 4th 15:30 CET |  Yan  | A. Tokovinin: Architecture of hierarchical stellar systems and their formation | https://arxiv.org/pdf/2109.09118.pdf |
 | October 11th 15:30 CET |  Floor | TBD |  TBD |
-| October 18th 15:30 CET |  -  | - | - |
+| October 18th 15:30 CET |  Everyone | Bring your own plot session | - |
 | October 25th 15:30 CET |  - | -|  - |
 | January 17th 15:30 CET | Eva Laplace [Tentative] | Binary-stripped stars | - |
 
