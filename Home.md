@@ -21,7 +21,7 @@ Welcome!
 |December 20th 15:30 CET  |  |  |  |
 |January 10th 15:30 CET  |  |  |  |
 | January 17th 15:30 CET | Eva Laplace [Tentative] | Binary-stripped stars | - |
-| January 124th 15:30 CET |  |  | - |
+| January 24th 15:30 CET |  |  | - |
 
 
 ***Some recommended papers below. Please feel free to add more!***
