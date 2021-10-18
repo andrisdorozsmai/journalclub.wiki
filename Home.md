@@ -16,7 +16,7 @@ Welcome!
 |November 22nd 15:30 CET  |  |  |  |
 |November 29th 15:30 CET  |  |  |  |
 |October 25th 15:30 CET  |  |  |  |
-|Decemeber 6th 15:30 CET  |  |  |  |
+|Decemeber 6th 15:30 CET  | Andris | What I've done during my PhD so far |  |
 |December 13th 15:30 CET  |  |  |  |
 |December 20th 15:30 CET  |  |  |  |
 |January 10th 15:30 CET  |  |  |  |
