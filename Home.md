@@ -12,11 +12,11 @@ Welcome!
 | October 25th 15:30 CET |  Everyone |  Bring your own plot session pt.2 |  - |
 |November 1st 15:30 CET  | Yan | Yan's own work |  |
 |November 8th 15:30 CET  | Tom | TBD | TBD |
-| November 15th 15:30 CET | Andris |  The luminous red nova AT 2018bwo in NGC45 and its binary yellow supergiant progenitor |https://arxiv.org/pdf/2102.05662.pdf |
+|Noveber 15th 15:30 CET  | Andris | What I've done during my PhD so far |  |
 |November 22nd 15:30 CET  |  |  |  |
 |November 29th 15:30 CET  |  |  |  |
 |October 25th 15:30 CET  |  |  |  |
-|Decemeber 6th 15:30 CET  | Andris | What I've done during my PhD so far |  |
+| December 6th 15:30 CET | Andris |  The luminous red nova AT 2018bwo in NGC45 and its binary yellow supergiant progenitor |https://arxiv.org/pdf/2102.05662.pdf |
 |December 13th 15:30 CET  |  |  |  |
 |December 20th 15:30 CET  |  |  |  |
 |January 10th 15:30 CET  |  |  |  |
