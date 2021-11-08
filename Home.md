@@ -10,8 +10,8 @@ Welcome!
 | October 11th 15:30 CET |  Floor | TBD |  TBD |
 | October 18th 15:30 CET |  Everyone | Bring your own plot session | - |
 | October 25th 15:30 CET |  Everyone |  Bring your own plot session pt.2 |  - |
-|November 1st 15:30 CET  | Yan | Yan's own work |  |
-|November 8th 15:30 CET  | Tom | TBD | TBD |
+|November 1st 15:30 CET  | Yan | Yan's own work: Tertiary Tides | e.g. https://arxiv.org/abs/1806.04149 |
+|November 8th 15:30 CET  | Tom | Mergers of Equal-Mass Binaries with Compact Object Companions from Mass Transfer in Triple Star Systems | https://arxiv.org/abs/2005.07536 |
 |Noveber 15th 15:30 CET  | Andris | What I've done during my PhD so far |  |
 |November 22nd 15:30 CET  |  |  |  |
 |November 29th 15:30 CET  |  |  |  |
