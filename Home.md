@@ -16,8 +16,8 @@ Welcome!
 |November 22nd 15:30 CET  |  |  |  |
 |November 29th 15:30 CET  |  |  |  |
 |October 25th 15:30 CET  |  |  |  |
-| December 6th 15:30 CET | Andris |  The luminous red nova AT 2018bwo in NGC45 and its binary yellow supergiant progenitor |https://arxiv.org/pdf/2102.05662.pdf |
-|December 13th 15:30 CET  |  |  |  |
+|December 6th 15:30 CET  | Sancho |  |  |
+| December 13th 15:30 CET | Andris |  The luminous red nova AT 2018bwo in NGC45 and its binary yellow supergiant progenitor |https://arxiv.org/pdf/2102.05662.pdf |
 |December 20th 15:30 CET  |  |  |  |
 |January 10th 15:30 CET  |  |  |  |
 | January 17th 15:30 CET | Eva Laplace [Tentative] | Binary-stripped stars | - |
