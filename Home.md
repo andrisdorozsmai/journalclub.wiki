@@ -13,7 +13,7 @@ Welcome!
 |November 1st 15:30 CET  | Yan | Yan's own work: Tertiary Tides | e.g. https://arxiv.org/abs/1806.04149 |
 |November 8th 15:30 CET  | Tom | Mergers of Equal-Mass Binaries with Compact Object Companions from Mass Transfer in Triple Star Systems | https://arxiv.org/abs/2005.07536 |
 |Noveber 15th 15:30 CET  | Andris | What I've done during my PhD so far |  |
-|November 22nd 15:30 CET  |  |  |  |
+|November 22nd 15:30 CET  | Zephyr Penoyre | Astometric binaries |e.g. https://arxiv.org/abs/2003.05456 |
 |November 29th 15:30 CET  |  |  |  |
 |October 25th 15:30 CET  |  |  |  |
 |December 6th 15:30 CET  | Sancho |  |  |
