@@ -14,11 +14,9 @@ Welcome!
 |November 8th 15:30 CET  | Tom | Mergers of Equal-Mass Binaries with Compact Object Companions from Mass Transfer in Triple Star Systems | https://arxiv.org/abs/2005.07536 |
 |Noveber 15th 15:30 CET  | Andris | What I've done during my PhD so far |  |
 |November 22nd 15:30 CET  | Zephyr Penoyre | Astometric binaries |e.g. https://arxiv.org/abs/2003.05456 |
-|November 29th 15:30 CET  |  |  |  |
-|October 25th 15:30 CET  |  |  |  |
+|November 29th 15:30 CET  | Floris | Partial-envelope stripping and nuclear-timescale mass transfer from evolved supergiants at low metallicity | https://arxiv.org/abs/2111.10271 |
 |December 6th 15:30 CET  | Sancho |  |  |
-| December 13th 15:30 CET | Andris |  The luminous red nova AT 2018bwo in NGC45 and its binary yellow supergiant progenitor |https://arxiv.org/pdf/2102.05662.pdf |
-|December 20th 15:30 CET  |  |  |  |
+| December 13th 15:30 CET |  |   |  |
 |January 10th 15:30 CET  |  |  |  |
 | January 17th 15:30 CET | Eva Laplace [Tentative] | Binary-stripped stars | - |
 | January 24th 15:30 CET |  |  | - |
