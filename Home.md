@@ -16,12 +16,14 @@ Welcome!
 |November 22nd 15:30 CET  | Zephyr Penoyre | Astometric binaries |e.g. https://arxiv.org/abs/2003.05456 |
 |November 29th 15:30 CET  | Floris | Partial-envelope stripping and nuclear-timescale mass transfer from evolved supergiants at low metallicity | https://arxiv.org/abs/2111.10271 |
 |December 6th 15:30 CET  | Sancho |  |  |
-| December 13th 15:30 CET |  |   |  |
-|January 10th 15:30 CET  |  |  |  |
-| January 17th 15:30 CET | Eva Laplace [Tentative] | Binary-stripped stars | - |
-| January 24th 15:30 CET |  |  | - |
-| January 31st 15:30 CET |  |  | - |
 | February 7th 15:30 CET | Tom | Practice talk | - |
+| February 21st 15:30 CET | PD interviews |  | - |
+| February 28th 15:30 CET | Tomer | his new results | - |
+| March 7th 13:30 CET |  |  | - |
+| March 14th 15:30 CET | Eva Laplace [Tentative] | Binary stripped stars | - |
+| March 21st 15:30 CET |  |  | - |
+| March 28th 15:30 CET |  |  | - |
+| April 4th 15:30 CET |  |  | - |
 
 
 ***Some recommended papers below. Please feel free to add more!***
